@@ -1,7 +1,7 @@
 # Installation
 `jira-cli` is available as a downloadable binary for Linux, macOS, and Windows from the [releases page](https://github.com/ankitpokhrel/jira-cli/releases).
 
-## Other options
+## Available Options
 
 - [Docker](#docker)
 - [Homebrew](#homebrew)
