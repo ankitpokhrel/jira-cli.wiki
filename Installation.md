@@ -80,7 +80,7 @@ Alternatively, you can install it the declarative way in NixOS with `environment
 
 ### Scoop (Windows)
 
-You can use Scoop to install `jira-cli`. First, [Install Scoop via Powershell](https://scoop.sh/), then install `jira-cli:
+You can use Scoop to install `jira-cli`. First, [Install Scoop via Powershell](https://scoop.sh/), then install `jira-cli`:
 
 ```
 scoop bucket add extras
